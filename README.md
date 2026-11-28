@@ -16,7 +16,7 @@ The Coyote Tests challenge the system's reliability, decision-making, operationa
 
 An independent educational project using synthetic data. Not affiliated with Warner Bros. or Looney Tunes.
 
-A Finnish-language, synthetic proof of concept exploring when rules, AI-assisted workflows and agentic orchestration are useful in a small fictional B2B business. 
+A Finnish-language, synthetic proof of concept exploring when rules, AI-assisted workflows and agentic orchestration could be useful in a small B2B business. 
 This is an independent learning project, not a production system or an employer project.
 
 ## What it does
