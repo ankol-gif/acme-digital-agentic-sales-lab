@@ -1,4 +1,4 @@
-# ACME DIGITAL — Agentic Sales Lab
+# ACME DIGITAL - Agentic Sales Lab
 
 **No rocket science. No exploding rockets. Just business value.**
 
@@ -16,7 +16,7 @@ Sound familiar in the world of AI?
 
 This project explores how to build agentic systems that deliver actual business value without unnecessary complexity, uncontrolled costs or unintended consequences.
 
-## One weekend. Two challenges.
+## One saturday. Two challenges.
 
 This independent learning project started with two fundamental questions:
 
