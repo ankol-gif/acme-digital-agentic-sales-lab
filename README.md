@@ -1,8 +1,23 @@
-# Acme Digital — Agentic Sales Lab
+# Acme Digital - Agentic Sales Lab
 
 **No rocket science. No exploding rockets. Just business value.**
 
-A Finnish-language, synthetic proof of concept exploring when rules, AI-assisted workflows and agentic orchestration are useful in a small B2B business. Acme Digital is fictional; this is an independent learning project, not a production system or an employer project.
+Why Acme Digital? Beep Beep!
+
+Inspired by the legendary Wile E. Coyote, the Road Runner and their infamous ACME contraptions, Acme Digital is a fictional five-person B2B technology company.
+
+The inspiration goes beyond the name. Wile E. Coyote's inventions are wonderfully ambitious, yet their execution often leaves something to be desired.
+
+Sound familiar in the world of AI?
+
+This project explores how to build agentic systems that deliver actual business value without unnecessary complexity, uncontrolled costs or unintended consequences.
+
+The Coyote Tests challenge the system's reliability, decision-making, operational boundaries and security.
+
+An independent educational project using synthetic data. Not affiliated with Warner Bros. or Looney Tunes.
+
+A Finnish-language, synthetic proof of concept exploring when rules, AI-assisted workflows and agentic orchestration are useful in a small fictional B2B business. 
+This is an independent learning project, not a production system or an employer project.
 
 ## What it does
 
