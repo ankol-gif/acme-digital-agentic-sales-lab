@@ -1,0 +1,3 @@
+# Minimum compatible API families; not a tested lockfile.
+streamlit>=1.40,<2
+openai>=1.66,<3

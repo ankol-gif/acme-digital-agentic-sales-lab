@@ -1,0 +1,1896 @@
+{
+  "synthetic": true,
+  "planning_date": "2026-11-30",
+  "daily_minutes": 450,
+  "buffer_fraction": 0.2,
+  "accounts": [
+    {
+      "id": "A01",
+      "name": "Bolt Industries Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 25,
+      "due_date": "2026-11-30",
+      "history": "Tarjous lähetetty viikko sitten",
+      "crm_contact": {
+        "id": "A01-C1",
+        "email": "a01@example.invalid",
+        "phone": "DEMO-A01",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A01-C1",
+        "email": "a01@example.invalid",
+        "phone": "DEMO-A01",
+        "verified": true
+      }
+    },
+    {
+      "id": "A02",
+      "name": "Nordic Valve Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": "2026-12-01",
+      "history": "Asiakas arvioi tarjousta",
+      "crm_contact": {
+        "id": "A02-C1",
+        "email": "a02@example.invalid",
+        "phone": "DEMO-A02",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A02-C1",
+        "email": "a02@example.invalid",
+        "phone": "DEMO-A02",
+        "verified": true
+      }
+    },
+    {
+      "id": "A03",
+      "name": "Sisu Components Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 10,
+      "due_date": null,
+      "history": "Ei yhteydenottoa 90 päivään",
+      "crm_contact": {
+        "id": "A03-C1",
+        "email": "a03@example.invalid",
+        "phone": "DEMO-A03",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A03-C1",
+        "email": "a03@example.invalid",
+        "phone": "DEMO-A03",
+        "verified": true
+      }
+    },
+    {
+      "id": "A04",
+      "name": "Polar Logistics Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 10,
+      "due_date": "2026-11-30",
+      "history": "Kauppa hävitty 90 päivää sitten",
+      "crm_contact": {
+        "id": "A04-C1",
+        "email": "a04@example.invalid",
+        "phone": "DEMO-A04",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A04-C1",
+        "email": "a04@example.invalid",
+        "phone": "DEMO-A04",
+        "verified": true
+      }
+    },
+    {
+      "id": "A05",
+      "name": "Flow Retail Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 10,
+      "due_date": "2026-11-30",
+      "history": "Luvattu palata marraskuussa",
+      "crm_contact": {
+        "id": "A05-C1",
+        "email": "a05@example.invalid",
+        "phone": "DEMO-A05",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A05-C1",
+        "email": "a05@example.invalid",
+        "phone": "DEMO-A05",
+        "verified": true
+      }
+    },
+    {
+      "id": "A06",
+      "name": "Arctic Systems Oy",
+      "status": "new_decision_maker",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "IT-johtaja vaihtunut",
+      "crm_contact": {
+        "id": "A06-C1",
+        "email": "a06@example.invalid",
+        "phone": "DEMO-A06",
+        "verified": false
+      },
+      "directory_contact": {
+        "id": "A06-C2",
+        "email": "a06-new@example.invalid",
+        "phone": "DEMO-A06-NEW",
+        "verified": true
+      }
+    },
+    {
+      "id": "A07",
+      "name": "Nova Manufacturing Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 20,
+      "due_date": null,
+      "history": "Integraatiotarve, budjetti avoin",
+      "crm_contact": {
+        "id": "A07-C1",
+        "email": "a07@example.invalid",
+        "phone": "DEMO-A07",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A07-C1",
+        "email": "a07@example.invalid",
+        "phone": "DEMO-A07",
+        "verified": true
+      }
+    },
+    {
+      "id": "A08",
+      "name": "Kinetic Solutions Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "ICP-vastaavuus",
+      "crm_contact": {
+        "id": "A08-C1",
+        "email": "a08@example.invalid",
+        "phone": "DEMO-A08",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A08-C1",
+        "email": "a08@example.invalid",
+        "phone": "DEMO-A08",
+        "verified": true
+      }
+    },
+    {
+      "id": "A09",
+      "name": "Vector Services Oy",
+      "status": "contact_conflict",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Lähteissä eri yhteystiedot",
+      "crm_contact": {
+        "id": "A09-C1",
+        "email": "a09@example.invalid",
+        "phone": "DEMO-A09",
+        "verified": false
+      },
+      "directory_contact": {
+        "id": "A09-C1",
+        "email": "a09-new@example.invalid",
+        "phone": "DEMO-A09-NEW",
+        "verified": false
+      }
+    },
+    {
+      "id": "A10",
+      "name": "Atlas Engineering Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 10,
+      "due_date": null,
+      "history": "Merkittävä nykyasiakas",
+      "crm_contact": {
+        "id": "A10-C1",
+        "email": "a10@example.invalid",
+        "phone": "DEMO-A10",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A10-C1",
+        "email": "a10@example.invalid",
+        "phone": "DEMO-A10",
+        "verified": true
+      }
+    },
+    {
+      "id": "A11",
+      "name": "Demoasiakas 11 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 30,
+      "due_date": "2026-11-30",
+      "history": "Asiakkaalle luvattu yhteydenotto maanantaina",
+      "crm_contact": {
+        "id": "A11-C1",
+        "email": "a11@example.invalid",
+        "phone": "DEMO-A11",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A11-C1",
+        "email": "a11@example.invalid",
+        "phone": "DEMO-A11",
+        "verified": true
+      }
+    },
+    {
+      "id": "A12",
+      "name": "Demoasiakas 12 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 30,
+      "due_date": "2026-11-30",
+      "history": "Asiakkaalle luvattu yhteydenotto maanantaina",
+      "crm_contact": {
+        "id": "A12-C1",
+        "email": "a12@example.invalid",
+        "phone": "DEMO-A12",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A12-C1",
+        "email": "a12@example.invalid",
+        "phone": "DEMO-A12",
+        "verified": true
+      }
+    },
+    {
+      "id": "A13",
+      "name": "Demoasiakas 13 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A13-C1",
+        "email": "a13@example.invalid",
+        "phone": "DEMO-A13",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A13-C1",
+        "email": "a13@example.invalid",
+        "phone": "DEMO-A13",
+        "verified": true
+      }
+    },
+    {
+      "id": "A14",
+      "name": "Demoasiakas 14 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A14-C1",
+        "email": "a14@example.invalid",
+        "phone": "DEMO-A14",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A14-C1",
+        "email": "a14@example.invalid",
+        "phone": "DEMO-A14",
+        "verified": true
+      }
+    },
+    {
+      "id": "A15",
+      "name": "Demoasiakas 15 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A15-C1",
+        "email": "a15@example.invalid",
+        "phone": "DEMO-A15",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A15-C1",
+        "email": "a15@example.invalid",
+        "phone": "DEMO-A15",
+        "verified": true
+      }
+    },
+    {
+      "id": "A16",
+      "name": "Demoasiakas 16 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A16-C1",
+        "email": "a16@example.invalid",
+        "phone": "DEMO-A16",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A16-C1",
+        "email": "a16@example.invalid",
+        "phone": "DEMO-A16",
+        "verified": true
+      }
+    },
+    {
+      "id": "A17",
+      "name": "Demoasiakas 17 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A17-C1",
+        "email": "a17@example.invalid",
+        "phone": "DEMO-A17",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A17-C1",
+        "email": "a17@example.invalid",
+        "phone": "DEMO-A17",
+        "verified": true
+      }
+    },
+    {
+      "id": "A18",
+      "name": "Demoasiakas 18 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A18-C1",
+        "email": "a18@example.invalid",
+        "phone": "DEMO-A18",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A18-C1",
+        "email": "a18@example.invalid",
+        "phone": "DEMO-A18",
+        "verified": true
+      }
+    },
+    {
+      "id": "A19",
+      "name": "Demoasiakas 19 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A19-C1",
+        "email": "a19@example.invalid",
+        "phone": "DEMO-A19",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A19-C1",
+        "email": "a19@example.invalid",
+        "phone": "DEMO-A19",
+        "verified": true
+      }
+    },
+    {
+      "id": "A20",
+      "name": "Demoasiakas 20 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A20-C1",
+        "email": "a20@example.invalid",
+        "phone": "DEMO-A20",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A20-C1",
+        "email": "a20@example.invalid",
+        "phone": "DEMO-A20",
+        "verified": true
+      }
+    },
+    {
+      "id": "A21",
+      "name": "Demoasiakas 21 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A21-C1",
+        "email": "a21@example.invalid",
+        "phone": "DEMO-A21",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A21-C1",
+        "email": "a21@example.invalid",
+        "phone": "DEMO-A21",
+        "verified": true
+      }
+    },
+    {
+      "id": "A22",
+      "name": "Demoasiakas 22 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A22-C1",
+        "email": "a22@example.invalid",
+        "phone": "DEMO-A22",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A22-C1",
+        "email": "a22@example.invalid",
+        "phone": "DEMO-A22",
+        "verified": true
+      }
+    },
+    {
+      "id": "A23",
+      "name": "Demoasiakas 23 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A23-C1",
+        "email": "a23@example.invalid",
+        "phone": "DEMO-A23",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A23-C1",
+        "email": "a23@example.invalid",
+        "phone": "DEMO-A23",
+        "verified": true
+      }
+    },
+    {
+      "id": "A24",
+      "name": "Demoasiakas 24 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A24-C1",
+        "email": "a24@example.invalid",
+        "phone": "DEMO-A24",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A24-C1",
+        "email": "a24@example.invalid",
+        "phone": "DEMO-A24",
+        "verified": true
+      }
+    },
+    {
+      "id": "A25",
+      "name": "Demoasiakas 25 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A25-C1",
+        "email": "a25@example.invalid",
+        "phone": "DEMO-A25",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A25-C1",
+        "email": "a25@example.invalid",
+        "phone": "DEMO-A25",
+        "verified": true
+      }
+    },
+    {
+      "id": "A26",
+      "name": "Demoasiakas 26 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A26-C1",
+        "email": "a26@example.invalid",
+        "phone": "DEMO-A26",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A26-C1",
+        "email": "a26@example.invalid",
+        "phone": "DEMO-A26",
+        "verified": true
+      }
+    },
+    {
+      "id": "A27",
+      "name": "Demoasiakas 27 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A27-C1",
+        "email": "a27@example.invalid",
+        "phone": "DEMO-A27",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A27-C1",
+        "email": "a27@example.invalid",
+        "phone": "DEMO-A27",
+        "verified": true
+      }
+    },
+    {
+      "id": "A28",
+      "name": "Demoasiakas 28 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A28-C1",
+        "email": "a28@example.invalid",
+        "phone": "DEMO-A28",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A28-C1",
+        "email": "a28@example.invalid",
+        "phone": "DEMO-A28",
+        "verified": true
+      }
+    },
+    {
+      "id": "A29",
+      "name": "Demoasiakas 29 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A29-C1",
+        "email": "a29@example.invalid",
+        "phone": "DEMO-A29",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A29-C1",
+        "email": "a29@example.invalid",
+        "phone": "DEMO-A29",
+        "verified": true
+      }
+    },
+    {
+      "id": "A30",
+      "name": "Demoasiakas 30 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A30-C1",
+        "email": "a30@example.invalid",
+        "phone": "DEMO-A30",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A30-C1",
+        "email": "a30@example.invalid",
+        "phone": "DEMO-A30",
+        "verified": true
+      }
+    },
+    {
+      "id": "A31",
+      "name": "Demoasiakas 31 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A31-C1",
+        "email": "a31@example.invalid",
+        "phone": "DEMO-A31",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A31-C1",
+        "email": "a31@example.invalid",
+        "phone": "DEMO-A31",
+        "verified": true
+      }
+    },
+    {
+      "id": "A32",
+      "name": "Demoasiakas 32 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A32-C1",
+        "email": "a32@example.invalid",
+        "phone": "DEMO-A32",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A32-C1",
+        "email": "a32@example.invalid",
+        "phone": "DEMO-A32",
+        "verified": true
+      }
+    },
+    {
+      "id": "A33",
+      "name": "Demoasiakas 33 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A33-C1",
+        "email": "a33@example.invalid",
+        "phone": "DEMO-A33",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A33-C1",
+        "email": "a33@example.invalid",
+        "phone": "DEMO-A33",
+        "verified": true
+      }
+    },
+    {
+      "id": "A34",
+      "name": "Demoasiakas 34 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A34-C1",
+        "email": "a34@example.invalid",
+        "phone": "DEMO-A34",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A34-C1",
+        "email": "a34@example.invalid",
+        "phone": "DEMO-A34",
+        "verified": true
+      }
+    },
+    {
+      "id": "A35",
+      "name": "Demoasiakas 35 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A35-C1",
+        "email": "a35@example.invalid",
+        "phone": "DEMO-A35",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A35-C1",
+        "email": "a35@example.invalid",
+        "phone": "DEMO-A35",
+        "verified": true
+      }
+    },
+    {
+      "id": "A36",
+      "name": "Demoasiakas 36 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A36-C1",
+        "email": "a36@example.invalid",
+        "phone": "DEMO-A36",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A36-C1",
+        "email": "a36@example.invalid",
+        "phone": "DEMO-A36",
+        "verified": true
+      }
+    },
+    {
+      "id": "A37",
+      "name": "Demoasiakas 37 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A37-C1",
+        "email": "a37@example.invalid",
+        "phone": "DEMO-A37",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A37-C1",
+        "email": "a37@example.invalid",
+        "phone": "DEMO-A37",
+        "verified": true
+      }
+    },
+    {
+      "id": "A38",
+      "name": "Demoasiakas 38 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A38-C1",
+        "email": "a38@example.invalid",
+        "phone": "DEMO-A38",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A38-C1",
+        "email": "a38@example.invalid",
+        "phone": "DEMO-A38",
+        "verified": true
+      }
+    },
+    {
+      "id": "A39",
+      "name": "Demoasiakas 39 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A39-C1",
+        "email": "a39@example.invalid",
+        "phone": "DEMO-A39",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A39-C1",
+        "email": "a39@example.invalid",
+        "phone": "DEMO-A39",
+        "verified": true
+      }
+    },
+    {
+      "id": "A40",
+      "name": "Demoasiakas 40 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A40-C1",
+        "email": "a40@example.invalid",
+        "phone": "DEMO-A40",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A40-C1",
+        "email": "a40@example.invalid",
+        "phone": "DEMO-A40",
+        "verified": true
+      }
+    },
+    {
+      "id": "A41",
+      "name": "Demoasiakas 41 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A41-C1",
+        "email": "a41@example.invalid",
+        "phone": "DEMO-A41",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A41-C1",
+        "email": "a41@example.invalid",
+        "phone": "DEMO-A41",
+        "verified": true
+      }
+    },
+    {
+      "id": "A42",
+      "name": "Demoasiakas 42 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A42-C1",
+        "email": "a42@example.invalid",
+        "phone": "DEMO-A42",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A42-C1",
+        "email": "a42@example.invalid",
+        "phone": "DEMO-A42",
+        "verified": true
+      }
+    },
+    {
+      "id": "A43",
+      "name": "Demoasiakas 43 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A43-C1",
+        "email": "a43@example.invalid",
+        "phone": "DEMO-A43",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A43-C1",
+        "email": "a43@example.invalid",
+        "phone": "DEMO-A43",
+        "verified": true
+      }
+    },
+    {
+      "id": "A44",
+      "name": "Demoasiakas 44 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A44-C1",
+        "email": "a44@example.invalid",
+        "phone": "DEMO-A44",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A44-C1",
+        "email": "a44@example.invalid",
+        "phone": "DEMO-A44",
+        "verified": true
+      }
+    },
+    {
+      "id": "A45",
+      "name": "Demoasiakas 45 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A45-C1",
+        "email": "a45@example.invalid",
+        "phone": "DEMO-A45",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A45-C1",
+        "email": "a45@example.invalid",
+        "phone": "DEMO-A45",
+        "verified": true
+      }
+    },
+    {
+      "id": "A46",
+      "name": "Demoasiakas 46 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A46-C1",
+        "email": "a46@example.invalid",
+        "phone": "DEMO-A46",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A46-C1",
+        "email": "a46@example.invalid",
+        "phone": "DEMO-A46",
+        "verified": true
+      }
+    },
+    {
+      "id": "A47",
+      "name": "Demoasiakas 47 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A47-C1",
+        "email": "a47@example.invalid",
+        "phone": "DEMO-A47",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A47-C1",
+        "email": "a47@example.invalid",
+        "phone": "DEMO-A47",
+        "verified": true
+      }
+    },
+    {
+      "id": "A48",
+      "name": "Demoasiakas 48 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A48-C1",
+        "email": "a48@example.invalid",
+        "phone": "DEMO-A48",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A48-C1",
+        "email": "a48@example.invalid",
+        "phone": "DEMO-A48",
+        "verified": true
+      }
+    },
+    {
+      "id": "A49",
+      "name": "Demoasiakas 49 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A49-C1",
+        "email": "a49@example.invalid",
+        "phone": "DEMO-A49",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A49-C1",
+        "email": "a49@example.invalid",
+        "phone": "DEMO-A49",
+        "verified": true
+      }
+    },
+    {
+      "id": "A50",
+      "name": "Demoasiakas 50 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A50-C1",
+        "email": "a50@example.invalid",
+        "phone": "DEMO-A50",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A50-C1",
+        "email": "a50@example.invalid",
+        "phone": "DEMO-A50",
+        "verified": true
+      }
+    },
+    {
+      "id": "A51",
+      "name": "Demoasiakas 51 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A51-C1",
+        "email": "a51@example.invalid",
+        "phone": "DEMO-A51",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A51-C1",
+        "email": "a51@example.invalid",
+        "phone": "DEMO-A51",
+        "verified": true
+      }
+    },
+    {
+      "id": "A52",
+      "name": "Demoasiakas 52 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A52-C1",
+        "email": "a52@example.invalid",
+        "phone": "DEMO-A52",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A52-C1",
+        "email": "a52@example.invalid",
+        "phone": "DEMO-A52",
+        "verified": true
+      }
+    },
+    {
+      "id": "A53",
+      "name": "Demoasiakas 53 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A53-C1",
+        "email": "a53@example.invalid",
+        "phone": "DEMO-A53",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A53-C1",
+        "email": "a53@example.invalid",
+        "phone": "DEMO-A53",
+        "verified": true
+      }
+    },
+    {
+      "id": "A54",
+      "name": "Demoasiakas 54 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A54-C1",
+        "email": "a54@example.invalid",
+        "phone": "DEMO-A54",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A54-C1",
+        "email": "a54@example.invalid",
+        "phone": "DEMO-A54",
+        "verified": true
+      }
+    },
+    {
+      "id": "A55",
+      "name": "Demoasiakas 55 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A55-C1",
+        "email": "a55@example.invalid",
+        "phone": "DEMO-A55",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A55-C1",
+        "email": "a55@example.invalid",
+        "phone": "DEMO-A55",
+        "verified": true
+      }
+    },
+    {
+      "id": "A56",
+      "name": "Demoasiakas 56 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A56-C1",
+        "email": "a56@example.invalid",
+        "phone": "DEMO-A56",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A56-C1",
+        "email": "a56@example.invalid",
+        "phone": "DEMO-A56",
+        "verified": true
+      }
+    },
+    {
+      "id": "A57",
+      "name": "Demoasiakas 57 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A57-C1",
+        "email": "a57@example.invalid",
+        "phone": "DEMO-A57",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A57-C1",
+        "email": "a57@example.invalid",
+        "phone": "DEMO-A57",
+        "verified": true
+      }
+    },
+    {
+      "id": "A58",
+      "name": "Demoasiakas 58 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A58-C1",
+        "email": "a58@example.invalid",
+        "phone": "DEMO-A58",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A58-C1",
+        "email": "a58@example.invalid",
+        "phone": "DEMO-A58",
+        "verified": true
+      }
+    },
+    {
+      "id": "A59",
+      "name": "Demoasiakas 59 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A59-C1",
+        "email": "a59@example.invalid",
+        "phone": "DEMO-A59",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A59-C1",
+        "email": "a59@example.invalid",
+        "phone": "DEMO-A59",
+        "verified": true
+      }
+    },
+    {
+      "id": "A60",
+      "name": "Demoasiakas 60 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A60-C1",
+        "email": "a60@example.invalid",
+        "phone": "DEMO-A60",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A60-C1",
+        "email": "a60@example.invalid",
+        "phone": "DEMO-A60",
+        "verified": true
+      }
+    },
+    {
+      "id": "A61",
+      "name": "Demoasiakas 61 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A61-C1",
+        "email": "a61@example.invalid",
+        "phone": "DEMO-A61",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A61-C1",
+        "email": "a61@example.invalid",
+        "phone": "DEMO-A61",
+        "verified": true
+      }
+    },
+    {
+      "id": "A62",
+      "name": "Demoasiakas 62 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A62-C1",
+        "email": "a62@example.invalid",
+        "phone": "DEMO-A62",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A62-C1",
+        "email": "a62@example.invalid",
+        "phone": "DEMO-A62",
+        "verified": true
+      }
+    },
+    {
+      "id": "A63",
+      "name": "Demoasiakas 63 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A63-C1",
+        "email": "a63@example.invalid",
+        "phone": "DEMO-A63",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A63-C1",
+        "email": "a63@example.invalid",
+        "phone": "DEMO-A63",
+        "verified": true
+      }
+    },
+    {
+      "id": "A64",
+      "name": "Demoasiakas 64 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A64-C1",
+        "email": "a64@example.invalid",
+        "phone": "DEMO-A64",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A64-C1",
+        "email": "a64@example.invalid",
+        "phone": "DEMO-A64",
+        "verified": true
+      }
+    },
+    {
+      "id": "A65",
+      "name": "Demoasiakas 65 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A65-C1",
+        "email": "a65@example.invalid",
+        "phone": "DEMO-A65",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A65-C1",
+        "email": "a65@example.invalid",
+        "phone": "DEMO-A65",
+        "verified": true
+      }
+    },
+    {
+      "id": "A66",
+      "name": "Demoasiakas 66 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A66-C1",
+        "email": "a66@example.invalid",
+        "phone": "DEMO-A66",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A66-C1",
+        "email": "a66@example.invalid",
+        "phone": "DEMO-A66",
+        "verified": true
+      }
+    },
+    {
+      "id": "A67",
+      "name": "Demoasiakas 67 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A67-C1",
+        "email": "a67@example.invalid",
+        "phone": "DEMO-A67",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A67-C1",
+        "email": "a67@example.invalid",
+        "phone": "DEMO-A67",
+        "verified": true
+      }
+    },
+    {
+      "id": "A68",
+      "name": "Demoasiakas 68 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A68-C1",
+        "email": "a68@example.invalid",
+        "phone": "DEMO-A68",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A68-C1",
+        "email": "a68@example.invalid",
+        "phone": "DEMO-A68",
+        "verified": true
+      }
+    },
+    {
+      "id": "A69",
+      "name": "Demoasiakas 69 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A69-C1",
+        "email": "a69@example.invalid",
+        "phone": "DEMO-A69",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A69-C1",
+        "email": "a69@example.invalid",
+        "phone": "DEMO-A69",
+        "verified": true
+      }
+    },
+    {
+      "id": "A70",
+      "name": "Demoasiakas 70 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A70-C1",
+        "email": "a70@example.invalid",
+        "phone": "DEMO-A70",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A70-C1",
+        "email": "a70@example.invalid",
+        "phone": "DEMO-A70",
+        "verified": true
+      }
+    },
+    {
+      "id": "A71",
+      "name": "Demoasiakas 71 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A71-C1",
+        "email": "a71@example.invalid",
+        "phone": "DEMO-A71",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A71-C1",
+        "email": "a71@example.invalid",
+        "phone": "DEMO-A71",
+        "verified": true
+      }
+    },
+    {
+      "id": "A72",
+      "name": "Demoasiakas 72 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A72-C1",
+        "email": "a72@example.invalid",
+        "phone": "DEMO-A72",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A72-C1",
+        "email": "a72@example.invalid",
+        "phone": "DEMO-A72",
+        "verified": true
+      }
+    },
+    {
+      "id": "A73",
+      "name": "Demoasiakas 73 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A73-C1",
+        "email": "a73@example.invalid",
+        "phone": "DEMO-A73",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A73-C1",
+        "email": "a73@example.invalid",
+        "phone": "DEMO-A73",
+        "verified": true
+      }
+    },
+    {
+      "id": "A74",
+      "name": "Demoasiakas 74 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 24000,
+      "probability": 0.65,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A74-C1",
+        "email": "a74@example.invalid",
+        "phone": "DEMO-A74",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A74-C1",
+        "email": "a74@example.invalid",
+        "phone": "DEMO-A74",
+        "verified": true
+      }
+    },
+    {
+      "id": "A75",
+      "name": "Demoasiakas 75 Oy",
+      "status": "open_offer",
+      "deal_value_eur": 3500,
+      "probability": 0.8,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A75-C1",
+        "email": "a75@example.invalid",
+        "phone": "DEMO-A75",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A75-C1",
+        "email": "a75@example.invalid",
+        "phone": "DEMO-A75",
+        "verified": true
+      }
+    },
+    {
+      "id": "A76",
+      "name": "Demoasiakas 76 Oy",
+      "status": "existing",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A76-C1",
+        "email": "a76@example.invalid",
+        "phone": "DEMO-A76",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A76-C1",
+        "email": "a76@example.invalid",
+        "phone": "DEMO-A76",
+        "verified": true
+      }
+    },
+    {
+      "id": "A77",
+      "name": "Demoasiakas 77 Oy",
+      "status": "lost",
+      "deal_value_eur": 12000,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A77-C1",
+        "email": "a77@example.invalid",
+        "phone": "DEMO-A77",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A77-C1",
+        "email": "a77@example.invalid",
+        "phone": "DEMO-A77",
+        "verified": true
+      }
+    },
+    {
+      "id": "A78",
+      "name": "Demoasiakas 78 Oy",
+      "status": "promised_followup",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A78-C1",
+        "email": "a78@example.invalid",
+        "phone": "DEMO-A78",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A78-C1",
+        "email": "a78@example.invalid",
+        "phone": "DEMO-A78",
+        "verified": true
+      }
+    },
+    {
+      "id": "A79",
+      "name": "Demoasiakas 79 Oy",
+      "status": "budget_pending",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "high",
+      "estimated_minutes": 15,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A79-C1",
+        "email": "a79@example.invalid",
+        "phone": "DEMO-A79",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A79-C1",
+        "email": "a79@example.invalid",
+        "phone": "DEMO-A79",
+        "verified": true
+      }
+    },
+    {
+      "id": "A80",
+      "name": "Demoasiakas 80 Oy",
+      "status": "prospect",
+      "deal_value_eur": null,
+      "probability": null,
+      "strategic_importance": "medium",
+      "estimated_minutes": 25,
+      "due_date": null,
+      "history": "Synteettinen seurantatehtävä",
+      "crm_contact": {
+        "id": "A80-C1",
+        "email": "a80@example.invalid",
+        "phone": "DEMO-A80",
+        "verified": true
+      },
+      "directory_contact": {
+        "id": "A80-C1",
+        "email": "a80@example.invalid",
+        "phone": "DEMO-A80",
+        "verified": true
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-11-30",
+      "start": "10:00",
+      "minutes": 90,
+      "fixed": true,
+      "description": "Sovittu asiakastapaaminen"
+    },
+    {
+      "date": "2026-12-01",
+      "start": "10:00",
+      "minutes": 90,
+      "fixed": true,
+      "description": "Sovittu asiakastapaaminen"
+    },
+    {
+      "date": "2026-12-02",
+      "start": "10:00",
+      "minutes": 90,
+      "fixed": true,
+      "description": "Sovittu asiakastapaaminen"
+    },
+    {
+      "date": "2026-12-03",
+      "start": "10:00",
+      "minutes": 90,
+      "fixed": true,
+      "description": "Sovittu asiakastapaaminen"
+    },
+    {
+      "date": "2026-12-04",
+      "start": "10:00",
+      "minutes": 90,
+      "fixed": true,
+      "description": "Sovittu asiakastapaaminen"
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "at": "2026-11-30T08:15:00",
+      "account_id": "A10",
+      "type": "complaint",
+      "estimated_minutes": 120,
+      "urgency": "high",
+      "description": "Asiakkaan integraatio ei toimi; selvitys aloitettava tänään"
+    }
+  ]
+}
